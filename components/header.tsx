@@ -48,17 +48,16 @@ export function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? "bg-background/80 backdrop-blur-lg border-b border-border" : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-50 text-white transition-all duration-300 dark:text-foreground ${isScrolled ? "bg-[#03045e]/95 backdrop-blur-lg border-b border-white/15 dark:bg-background/80 dark:border-border" : "bg-[#03045e] dark:bg-transparent"
         }`}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href={`/${language}`} className="flex items-center">
             <img
-              src="/tclogo.svg"
+              src="/TCMINDAI.svg"
               alt="TechnomindAI — Intelligent Solutions"
-              className="h-10 md:h-12 w-auto"
-              style={{ height: '5rem' }}
+              className="h-14 w-auto md:h-16"
             />
           </Link>
 
@@ -69,13 +68,13 @@ export function Header() {
                 <Link
                   key={`${item.href}-${idx}`}
                   href={item.href}
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
+                  className="text-sm font-medium text-white/90 hover:text-[#ade8f4] transition-colors dark:text-foreground/80 dark:hover:text-primary"
                 >
                   {item.label}
                 </Link>
               ) : (
                 <DropdownMenu key={`dropdown-${idx}`}>
-                  <DropdownMenuTrigger className="flex items-center gap-1 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
+                  <DropdownMenuTrigger className="flex items-center gap-1 text-sm font-medium text-white/90 hover:text-[#ade8f4] transition-colors dark:text-foreground/80 dark:hover:text-primary">
                     {item.label}
                     <ChevronDown className="h-4 w-4" />
                   </DropdownMenuTrigger>
@@ -97,7 +96,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="icon">
+                <Button variant="ghost" size="icon" className="text-white hover:bg-white/10 hover:text-white dark:text-foreground dark:hover:bg-accent dark:hover:text-accent-foreground">
                   <Globe className="h-5 w-5" />
                 </Button>
               </DropdownMenuTrigger>
@@ -120,14 +119,14 @@ export function Header() {
               </DropdownMenuContent>
             </DropdownMenu>
 
-            <Button variant="ghost" size="icon" onClick={toggleTheme}>
+            <Button variant="ghost" size="icon" className="text-white hover:bg-white/10 hover:text-white dark:text-foreground dark:hover:bg-accent dark:hover:text-accent-foreground" onClick={toggleTheme}>
               {theme === "light" ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
             </Button>
 
             <Button
               variant="ghost"
               size="icon"
-              className="lg:hidden"
+              className="text-white hover:bg-white/10 hover:text-white dark:text-foreground dark:hover:bg-accent dark:hover:text-accent-foreground lg:hidden"
               onClick={() => setIsMenuOpen((v) => !v)}
             >
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -137,25 +136,25 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <nav className="lg:hidden py-4 border-top border-border bg-background/95 backdrop-blur-lg">
+          <nav className="lg:hidden py-4 border-t border-white/15 bg-[#03045e]/95 text-white backdrop-blur-lg dark:border-border dark:bg-background/95 dark:text-foreground">
             {navItems.map((item, idx) =>
               item.type === "link" ? (
                 <Link
                   key={`${item.href}-${idx}`}
                   href={item.href}
-                  className="block py-3 text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
+                  className="block py-3 text-sm font-medium text-white/90 hover:text-[#ade8f4] transition-colors dark:text-foreground/80 dark:hover:text-primary"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.label}
                 </Link>
               ) : (
                 <div key={`dropdown-${idx}`} className="py-3">
-                  <div className="text-sm font-medium text-foreground/80 mb-2">{item.label}</div>
+                  <div className="text-sm font-medium text-white/90 mb-2 dark:text-foreground/80">{item.label}</div>
                   {item.items.map((cat) => (
                     <Link
                       key={cat.href}
                       href={cat.href}
-                      className="block py-2 ps-4 text-sm text-foreground/60 hover:text-primary transition-colors"
+                      className="block py-2 ps-4 text-sm text-white/70 hover:text-[#ade8f4] transition-colors dark:text-foreground/60 dark:hover:text-primary"
                       onClick={() => setIsMenuOpen(false)}
                     >
                       {cat.label}

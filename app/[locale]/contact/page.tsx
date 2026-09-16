@@ -119,12 +119,12 @@ export default async function ContactPage({
                         {{ en: "Address", ar: "العنوان", tr: "Adres" }[lang]}
                       </h3>
                       <a
-                        href="https://www.google.com/maps/search/?api=1&query=Frederick%20Street%2C%20London%2C%20England%2C%20WC1X%200ND"
+                        href="https://www.google.com/maps/search/?api=1&query=2%20Frederick%20Street%2C%20London%2C%20England%2C%20WC1X%200ND"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-muted-foreground transition-colors hover:text-primary"
                       >
-                        Frederick Street, London, England, WC1X 0ND
+                        2 Frederick Street, London, England, WC1X 0ND
                       </a>
                     </div>
                   </div>

@@ -22,27 +22,26 @@ export function Footer() {
   ]
 
   return (
-    <footer className="bg-card border-t border-border">
+    <footer className="border-t border-white/15 bg-[#03045e] text-white dark:border-border dark:bg-card dark:text-foreground">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
           <div>
             <Link href={`/${language}`} className="flex items-center">
               <img
-                src="/tclogo.svg"
+                src="/TCMINDAI.svg"
                 alt="TechnomindAI — Intelligent Solutions"
-                className="h-10 md:h-12 w-auto"
-                style={{ height: '5rem' }}
+                className="h-14 w-auto md:h-16"
               />
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed">{t("heroSubtitle")}</p>
+            <p className="text-sm leading-relaxed text-white/75 dark:text-muted-foreground">{t("heroSubtitle")}</p>
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4 text-foreground">{t("quickLinks")}</h4>
+            <h4 className="font-semibold mb-4 text-white dark:text-foreground">{t("quickLinks")}</h4>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                  <Link href={link.href} className="text-sm text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary">
                     {link.label}
                   </Link>
                 </li>
@@ -51,11 +50,11 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4 text-foreground">{t("exploreMore")}</h4>
+            <h4 className="font-semibold mb-4 text-white dark:text-foreground">{t("exploreMore")}</h4>
             <ul className="space-y-2">
               {exploreLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                  <Link href={link.href} className="text-sm text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary">
                     {link.label}
                   </Link>
                 </li>
@@ -64,21 +63,21 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4 text-foreground">{t("followUs")}</h4>
+            <h4 className="font-semibold mb-4 text-white dark:text-foreground">{t("followUs")}</h4>
             <div className="flex gap-4">
-              <a href="https://www.linkedin.com/company/technomind-ai/" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="https://www.linkedin.com/company/technomind-ai/" className="text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary">
                 <Linkedin className="h-5 w-5" />
               </a>
             </div>
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4 text-foreground">{t("contactInfo")}</h4>
+            <h4 className="font-semibold mb-4 text-white dark:text-foreground">{t("contactInfo")}</h4>
             <ul className="space-y-3 text-sm">
               <li>
                 <a
                   href="mailto:info@technomindai.com"
-                  className="flex items-start gap-2 text-muted-foreground hover:text-primary transition-colors"
+                  className="flex items-start gap-2 text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary"
                 >
                   <Mail className="h-4 w-4 shrink-0 mt-0.5" />
                   <span>info@technomindai.com</span>
@@ -86,19 +85,19 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Frederick%20Street%2C%20London%2C%20England%2C%20WC1X%200ND"
+                  href="https://www.google.com/maps/search/?api=1&query=2%20Frederick%20Street%2C%20London%2C%20England%2C%20WC1X%200ND"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-2 text-muted-foreground hover:text-primary transition-colors"
+                  className="flex items-start gap-2 text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary"
                 >
                   <MapPin className="h-4 w-4 shrink-0 mt-0.5" />
-                  <span>Frederick Street, London, England, WC1X 0ND</span>
+                  <span>2 Frederick Street, London, England, WC1X 0ND</span>
                 </a>
               </li>
               <li>
                 <a
                   href="tel:+447747984494"
-                  className="flex items-start gap-2 text-muted-foreground hover:text-primary transition-colors"
+                  className="flex items-start gap-2 text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary"
                 >
                   <Phone className="h-4 w-4 shrink-0 mt-0.5" />
                   <span>+447747984494</span>
@@ -109,7 +108,7 @@ export function Footer() {
                   href="https://wa.me/447747984494"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-2 text-muted-foreground hover:text-primary transition-colors"
+                  className="flex items-start gap-2 text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary"
                 >
                   <MessageCircle className="h-4 w-4 shrink-0 mt-0.5" />
                   <span>WhatsApp: +447747984494</span>
@@ -119,7 +118,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
+        <div className="border-t border-white/15 pt-8 text-center text-sm text-white/75 dark:border-border dark:text-muted-foreground">
           <p>&copy; {new Date().getFullYear()} TechnoMindAI. All rights reserved.</p>
         </div>
       </div>
