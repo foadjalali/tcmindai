@@ -85,13 +85,13 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=2%20Frederick%20Street%2C%20London%2C%20England%2C%20WC1X%200ND"
+                  href="https://www.google.com/maps/search/?api=1&query=Flat%206%2C%20Canterbury%20House%2C%20Canterbury%20Road%2C%20London%2C%20NW6%205FR"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-2 text-white/75 transition-colors hover:text-[#ade8f4] dark:text-muted-foreground dark:hover:text-primary"
                 >
                   <MapPin className="h-4 w-4 shrink-0 mt-0.5" />
-                  <span>2 Frederick Street, London, England, WC1X 0ND</span>
+                  <span>Flat 6, Canterbury House, Canterbury Road, London, NW6 5FR</span>
                 </a>
               </li>
               <li>
