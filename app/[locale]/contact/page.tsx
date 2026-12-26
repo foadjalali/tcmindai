@@ -119,7 +119,7 @@ export default async function ContactPage({
                         {{ en: "Address", ar: "العنوان", tr: "Adres" }[lang]}
                       </h3>
                       <a
-                        href="https://www.google.com/maps/search/?api=1&query=Flat%206%2C%20Canterbury%20House%2C%20Canterbury%20Road%2C%20London%2C%20NW6%205FR"
+                        href="https://www.google.com/maps/search/?api=1&query=51.5344246%2C-0.1973421"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-muted-foreground transition-colors hover:text-primary"
@@ -189,7 +189,7 @@ export default async function ContactPage({
           <div className="mt-12">
             <MapSection
               locale={lang}
-              embedUrl="https://www.openstreetmap.org/export/embed.html?bbox=-0.1181885,51.5275467,-0.1161885,51.5285467&layer=mapnik&marker=51.5280467,-0.1171885"
+              embedUrl="https://www.openstreetmap.org/export/embed.html?bbox=-0.1983421,51.5334246,-0.1963421,51.5354246&layer=mapnik&marker=51.5344246,-0.1973421"
             />
           </div>
         </div>
